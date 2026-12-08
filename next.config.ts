@@ -11,6 +11,18 @@ const nextConfig: NextConfig = {
    * client bundle: no hydration, no strip centring, native form posts. Allow the
    * private ranges so LAN testing works in dev. Production builds are unaffected.
    */
+  /**
+   * The old per-avatar landing pages (V2 ad sets) are retired: send anyone with an old
+   * link or ad to the homepage. Temporary (307) so it can be undone without browsers
+   * having cached it forever. Query strings (UTMs, fbclid) pass through.
+   */
+  async redirects() {
+    return ["founders", "fitness", "creators", "tutors", "salons", "brands"].map((p) => ({
+      source: `/${p}`,
+      destination: "/",
+      permanent: false,
+    }));
+  },
   allowedDevOrigins: ["localhost", "127.0.0.1", "192.168.*.*", "10.*.*.*", "172.*.*.*", "*.local"],
 };
 

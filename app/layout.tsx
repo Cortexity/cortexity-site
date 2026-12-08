@@ -11,10 +11,10 @@ export const metadata: Metadata = {
     template: "%s — Cortexity",
   },
   description:
-    "iPhone, Android and web apps. One fixed price, a new build every week and a 100% satisfaction guarantee.",
+    "iPhone, Android and web apps, built by the founder himself. One fixed price, and you own the code.",
   openGraph: {
     title: "Cortexity — Your app’s first version, working in 21 days.",
-    description: "iPhone, Android and web apps, built by the founder himself. One fixed price, a new build every week, and you own the code.",
+    description: "iPhone, Android and web apps, built by the founder himself. One fixed price, 100% satisfaction guaranteed, and you own the code.",
     url: "https://www.cortexity.studio",
     siteName: "Cortexity",
     type: "website",

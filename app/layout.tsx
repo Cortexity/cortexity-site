@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s — Cortexity",
   },
   description:
-    "iPhone, Android and web apps, built by the founder himself. One fixed price, and you own the code.",
+    "iPhone, Android and web apps, built by the founder himself. One fixed price, 100% satisfaction guaranteed, and you own the code.",
   openGraph: {
     title: "Cortexity — Your app’s first version, working in 21 days.",
     description: "iPhone, Android and web apps, built by the founder himself. One fixed price, 100% satisfaction guaranteed, and you own the code.",

@@ -5,7 +5,7 @@ import { Home } from "@/components/home/Home";
 export const metadata: Metadata = {
   title: { absolute: "Cortexity — Your app’s first version, working in 21 days." },
   description:
-    "iPhone, Android and web apps, built by the founder himself. One fixed price, and you own the code. First working version in 21 days.",
+    "iPhone, Android and web apps, built by the founder himself. One fixed price, 100% satisfaction guaranteed, and you own the code.",
   alternates: { canonical: "/" },
 };
 
